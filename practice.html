@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Physics practice | Homework</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="index.html">Homework</a>
+      <nav>
+        <a href="index.html">Sheets</a>
+        <a href="practice.html" aria-current="page">Practice</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Physics practice</h1>
+    <p class="lead">New numbers every time. Use g = 10 N/kg and type just the number. Formulas are on the <a href="physics.html#formulas">physics sheet</a>.</p>
+
+    <div class="topics" id="topics" role="group" aria-label="Topic">
+      <button type="button" class="on" data-topic="all" aria-pressed="true">All</button>
+      <button type="button" class="ghost" data-topic="energy" aria-pressed="false">Energy</button>
+      <button type="button" class="ghost" data-topic="electricity" aria-pressed="false">Electricity</button>
+      <button type="button" class="ghost" data-topic="heat" aria-pressed="false">Heat and density</button>
+    </div>
+
+    <div class="stats" id="stats" aria-live="polite"></div>
+
+    <div id="card"></div>
+
+    <p style="margin-top:22px"><button type="button" class="ghost" id="reset">Reset score</button></p>
+  </main>
+
+  <footer>
+    <div class="wrap"><a href="physics.html">Open the physics sheet</a></div>
+  </footer>
+
+  <script src="practice.js"></script>
+</body>
+</html>
