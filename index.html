@@ -3,7 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Homework</title>
+  <title>Revision sheets | Homework</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,33 +16,38 @@
       <nav>
         <a href="index.html" aria-current="page">Sheets</a>
         <a href="practice.html">Practice</a>
+        <a href="search.html">Search</a>
       </nav>
+      <form class="hsearch" action="search.html" method="get" role="search">
+        <input type="search" name="q" placeholder="Search sheets" aria-label="Search sheets">
+        <button type="submit">Search</button>
+      </form>
     </div>
   </header>
 
   <main class="wrap">
     <h1>Homework</h1>
-    <p class="lead">Revision sheets and practice questions, all in one place.</p>
+    <p class="lead">Revision sheets and practice for the Year 10 tuition course. Plain, quick to read, with diagrams.</p>
 
-    <h3>Sheets</h3>
+    <h2 style="margin-top:8px;border-top:none;padding-top:0">Sheets</h2>
     <div class="cards">
-      <a class="card" href="physics.html">
-        <strong>Physics revision sheet</strong>
-        <span>Energy, efficiency, resources, circuits, mains safety, power, specific heat capacity, density, formulas and a self-test.</span>
-      </a>
+      <a class="card" href="physics.html"><strong>Physics revision sheet</strong><span>Energy, electricity, heat and density, with formulas and a self-test.</span></a>
+      <a class="card" href="biology.html"><strong>Biology revision sheet</strong><span>Cells, microscopy, transport, digestion, respiration and the circulatory system.</span></a>
+      <a class="card" href="chemistry.html"><strong>Chemistry revision sheet</strong><span>Particles, separation, the periodic table, bonding, equations and reactivity.</span></a>
     </div>
 
-    <h3>Practice</h3>
+    <h2>Practice</h2>
     <div class="cards">
-      <a class="card" href="practice.html">
-        <strong>Physics practice</strong>
-        <span>Endless questions with new numbers each time. Pick a topic, keep a streak, see the working.</span>
-      </a>
+      <a class="card" href="practice.html#physics"><strong>Physics practice</strong><span>New numbers every time. Drop a plush cat from a building and work out the wasted energy.</span></a>
+      <a class="card" href="practice.html#biology"><strong>Biology practice</strong><span>Magnification, percentage change, SA:V and plenty of quick questions.</span></a>
+      <a class="card" href="practice.html#chemistry"><strong>Chemistry practice</strong><span>Rf values, Mr, balancing equations, ionic formulas and displacement.</span></a>
     </div>
+
+    <h2>Find something</h2>
+    <p><a href="search.html">Search all the sheets</a> for a word, a formula or a topic.</p>
   </main>
-
   <footer>
-    <div class="wrap">New sheets get added to the list above.</div>
+    <div class="wrap"><a href="index.html">Back to all sheets</a></div>
   </footer>
 </body>
 </html>

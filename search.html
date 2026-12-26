@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search | Homework</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="index.html">Homework</a>
+      <nav>
+        <a href="index.html">Sheets</a>
+        <a href="practice.html">Practice</a>
+        <a href="search.html" aria-current="page">Search</a>
+      </nav>
+      <form class="hsearch" action="search.html" method="get" role="search">
+        <input type="search" name="q" placeholder="Search sheets" aria-label="Search sheets">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Search</h1>
+    <p class="lead">Searches every section of the physics, biology and chemistry sheets.</p>
+    <form class="search-box" action="search.html" method="get" role="search">
+      <input type="search" id="q" name="q" placeholder="e.g. osmosis, Rf, specific heat" aria-label="Search" autofocus>
+      <button type="submit">Search</button>
+    </form>
+    <div class="search-meta" id="meta" aria-live="polite"></div>
+    <div id="results"></div>
+  </main>
+  <footer>
+    <div class="wrap"><a href="index.html">Back to all sheets</a></div>
+  </footer>
+  <script src="search-index.js"></script>
+  <script src="search.js"></script>
+</body>
+</html>

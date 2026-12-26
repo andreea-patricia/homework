@@ -3,7 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Physics practice | Homework</title>
+  <title>Practice | Homework</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,20 +16,26 @@
       <nav>
         <a href="index.html">Sheets</a>
         <a href="practice.html" aria-current="page">Practice</a>
+        <a href="search.html">Search</a>
       </nav>
+      <form class="hsearch" action="search.html" method="get" role="search">
+        <input type="search" name="q" placeholder="Search sheets" aria-label="Search sheets">
+        <button type="submit">Search</button>
+      </form>
     </div>
   </header>
 
   <main class="wrap">
-    <h1>Physics practice</h1>
-    <p class="lead">New numbers every time. Use g = 10 N/kg and type just the number. Formulas are on the <a href="physics.html#formulas">physics sheet</a>.</p>
+    <h1 id="title">Physics practice</h1>
+    <p class="lead">New numbers every time. For number questions, type just the number.<span id="gnote"> Use g = 10 N/kg.</span> Formulas are on the <a id="sheetlink" href="physics.html#formulas">physics sheet</a>.</p>
 
-    <div class="topics" id="topics" role="group" aria-label="Topic">
-      <button type="button" class="on" data-topic="all" aria-pressed="true">All</button>
-      <button type="button" class="ghost" data-topic="energy" aria-pressed="false">Energy</button>
-      <button type="button" class="ghost" data-topic="electricity" aria-pressed="false">Electricity</button>
-      <button type="button" class="ghost" data-topic="heat" aria-pressed="false">Heat and density</button>
+    <div class="topics" id="subjects" role="group" aria-label="Subject">
+      <button type="button" class="on" data-subject="physics" aria-pressed="true">Physics</button>
+      <button type="button" class="ghost" data-subject="biology" aria-pressed="false">Biology</button>
+      <button type="button" class="ghost" data-subject="chemistry" aria-pressed="false">Chemistry</button>
     </div>
+
+    <div class="topics" id="topics" role="group" aria-label="Topic"></div>
 
     <div class="stats" id="stats" aria-live="polite"></div>
 
@@ -36,9 +45,13 @@
   </main>
 
   <footer>
-    <div class="wrap"><a href="physics.html">Open the physics sheet</a></div>
+    <div class="wrap"><a id="footlink" href="physics.html">Open the physics sheet</a></div>
   </footer>
 
+  <script src="practice-core.js"></script>
+  <script src="bank-physics.js"></script>
+  <script src="bank-biology.js"></script>
+  <script src="bank-chemistry.js"></script>
   <script src="practice.js"></script>
 </body>
 </html>
